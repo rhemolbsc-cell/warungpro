@@ -26,9 +26,9 @@
 <main>
 <article>
   <h1>Kebijakan Privasi WarunxsPro</h1>
-  <p class="kecil">Berlaku sejak 24 November 2026</p>
+  <p class="kecil">Berlaku sejak 24 November 2026 &middot; diperbarui 2 Desember 2026</p>
 
-  <p>Kebijakan ini menjelaskan data apa yang diakses aplikasi Android WarunxsPro ("aplikasi"), untuk apa, dan di mana data disimpan. WarunxsPro dirancang agar data warung tetap menjadi milik pemilik warung: pengembang tidak menjalankan server penyimpanan data dan tidak dapat melihat data Anda.</p>
+  <p>Kebijakan ini menjelaskan data apa yang diakses aplikasi Android WarunxsPro ("aplikasi"), untuk apa, dan di mana data disimpan. WarunxsPro dirancang agar data warung tetap menjadi milik pemilik warung: pengembang tidak menjalankan server penyimpanan data warung dan tidak dapat melihat data warung Anda (barang, stok, penjualan).</p>
 
   <h2>1. Data yang diakses dari akun Google Anda</h2>
   <p>Saat Anda memilih "Masuk dengan Google", aplikasi meminta izin berikut:</p>
@@ -46,13 +46,22 @@
     <li><b>Di Google Sheet milik pemilik warung</b>, di Google Drive akun pemilik. Sheet ini dapat dibuka, diunduh, atau dihapus oleh pemilik kapan saja melalui Google Drive.</li>
   </ul>
   <p>Kode acak per HP dibuat oleh aplikasi (bukan nomor IMEI atau ID perangkat dari Android) dan hanya dipakai agar aplikasi tahu apakah warung dipakai di lebih dari satu HP.</p>
-  <p>Data tidak dikirim ke server pengembang atau pihak lain.</p>
+  <p>Data warung (barang, harga, stok, penjualan, barang masuk) <b>tidak pernah</b> dikirim ke pengembang atau pihak lain.</p>
+
+  <h3>Data yang dikirim ke pengembang</h3>
+  <p>Untuk mengelola lisensi dan memberi bantuan, aplikasi mengirim data berikut ke Google Sheet milik pengembang (melalui Google Apps Script):</p>
+  <ul>
+    <li>alamat email akun Google dan peran (pemilik atau kasir);</li>
+    <li>nama warung, dan untuk kasir: email pemilik warung;</li>
+    <li>tanggal habis lisensi, versi aplikasi, dan kode acak per HP.</li>
+  </ul>
+  <p>Data ini dikirim saat Anda memilih "Pemilik warung" sebelum memasukkan kode lisensi, saat mengaktifkan atau memperpanjang lisensi, saat kasir bergabung, saat lisensi habis, dan sekali sehari saat aplikasi dibuka. Data ini hanya dipakai untuk membuat dan mengelola kode lisensi, menghubungi Anda tentang lisensi, dan mengetahui versi aplikasi yang masih dipakai. Data ini tidak dijual dan tidak dipakai untuk iklan. Anda dapat meminta data ini dihapus melalui kontak di bagian 10.</p>
 
   <h2>3. Penggunaan data Google (Limited Use)</h2>
   <p>Penggunaan dan pemindahan informasi yang diterima dari Google API oleh WarunxsPro mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Kebijakan Data Pengguna Layanan Google API</a>, termasuk persyaratan Penggunaan Terbatas (Limited Use). Secara khusus:</p>
   <ul>
     <li>Data Google hanya dipakai untuk menjalankan fitur aplikasi yang terlihat oleh pengguna (menyimpan dan menyinkronkan data warung).</li>
-    <li>Data Google tidak dijual, tidak dipakai untuk iklan, dan tidak dipindahkan ke pihak lain.</li>
+    <li>Data Google tidak dijual, tidak dipakai untuk iklan, dan tidak dipindahkan ke pihak lain. Satu-satunya data dari akun Google yang dikirim ke pengembang adalah alamat email, khusus untuk pengelolaan lisensi (lihat bagian 2).</li>
     <li>Tidak ada manusia yang membaca data Google Anda, kecuali atas persetujuan Anda untuk keperluan bantuan teknis, atau jika diwajibkan hukum.</li>
     <li>Data Google tidak dipakai untuk melatih model kecerdasan buatan.</li>
   </ul>
@@ -71,6 +80,7 @@
     <li>Tombol <b>Keluar</b> di aplikasi menghapus data di HP tersebut.</li>
     <li>Untuk menghapus seluruh data warung, hapus Google Sheet "WarunxsPro" dari Google Drive Anda.</li>
     <li>Untuk mencabut izin aplikasi, buka <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a> lalu hapus akses WarunxsPro.</li>
+    <li>Untuk menghapus data lisensi Anda yang tercatat di pengembang (email, nama warung, versi aplikasi), hubungi kontak di bagian 10.</li>
   </ul>
 
   <h2>7. Keamanan</h2>
